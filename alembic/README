@@ -1,0 +1,2 @@
+Run `alembic upgrade head` to create the schema. Never create production tables from application startup.
+
